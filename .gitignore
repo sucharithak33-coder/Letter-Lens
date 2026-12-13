@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Your own settings and passwords (never upload)
+.env
+
+# The database and the letter files it makes (rebuilt by the install steps)
+*.sqlite3
+media/
+staticfiles/
+
+# Letters collected from the inbox
+data/inbox/*
+data/processed/*
+!data/inbox/.gitkeep
+!data/processed/.gitkeep
+
+# The Kaggle dataset is downloaded from Kaggle, not stored here
+data/dataset/
+
+# SNOMED CT files come from NHS TRUD; the licence means each person downloads their own copy
+data/snomed/*
+!data/snomed/.gitkeep
+
+# Mac / Windows system files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,100 @@
+{
+  "test_letters": 30,
+  "rq1_findings": {
+    "diagnosis": {
+      "precision": 0.969,
+      "recall": 0.969,
+      "F1": 0.969
+    },
+    "medication": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "F1": 1.0
+    },
+    "medication_no_action": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "F1": 1.0
+    },
+    "investigation": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "F1": 1.0
+    },
+    "referral_request": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "F1": 1.0
+    },
+    "already_done": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "F1": 1.0
+    }
+  },
+  "rq1_overall_exact": {
+    "precision": 0.992,
+    "recall": 0.992,
+    "F1": 0.992
+  },
+  "rq1_certainty_accuracy": 1.0,
+  "rq2_routing": {
+    "A: TF-IDF + LR | safeguarding": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "F1": 1.0,
+      "letters": 7.0
+    },
+    "A: TF-IDF + LR | mental-health": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "F1": 1.0,
+      "letters": 9.0
+    },
+    "A: TF-IDF + LR | referral": {
+      "precision": 0.909,
+      "recall": 0.833,
+      "F1": 0.87,
+      "letters": 12.0
+    },
+    "A: TF-IDF + LR | results": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "F1": 1.0,
+      "letters": 3.0
+    },
+    "A: TF-IDF + LR | macro average": {
+      "F1": 0.967,
+      "exact match (all inboxes right)": 0.9
+    },
+    "B: spaCy | safeguarding": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "F1": 1.0,
+      "letters": 7.0
+    },
+    "B: spaCy | mental-health": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "F1": 1.0,
+      "letters": 9.0
+    },
+    "B: spaCy | referral": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "F1": 1.0,
+      "letters": 12.0
+    },
+    "B: spaCy | results": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "F1": 1.0,
+      "letters": 3.0
+    },
+    "B: spaCy | macro average": {
+      "F1": 1.0,
+      "exact match (all inboxes right)": 1.0
+    }
+  },
+  "routing_errors_on_all_letters": 3
+}

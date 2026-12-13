@@ -1,0 +1,9 @@
+{
+  "labels":[
+    "safeguarding",
+    "mental-health",
+    "referral",
+    "results"
+  ],
+  "threshold":0.5
+}

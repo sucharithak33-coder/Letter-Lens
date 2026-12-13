@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}Patients{% endblock %}
+{% block content %}
+<div class="page-head">
+  <h1>Patients</h1>
+  <a class="btn primary" href="{% url 'patients:create' %}">Register a patient</a>
+</div>
+<form method="get" class="search">{{ form.q }} <button class="btn">Search</button></form>
+<table class="table">
+  <thead><tr><th>Name</th><th>NHS number</th><th>Date of birth</th><th>Postcode</th><th>Letters</th><th></th></tr></thead>
+  <tbody>
+  {% for p in page %}
+    <tr>
+      <td><a href="{{ p.get_absolute_url }}">{{ p.last_name|upper }}, {{ p.first_name }}</a></td>
+      <td class="mono">{{ p.nhs_number_display }}</td>
+      <td>{{ p.date_of_birth|date:"d M Y" }}</td>
+      <td>{{ p.postcode }}</td>
+      <td>{{ p.document_count }}</td>
+      <td>{% if p.deceased %}<span class="tag danger">Deceased</span>{% elif not p.is_active %}<span class="tag">Left</span>{% endif %}</td>
+    </tr>
+  {% empty %}
+    <tr><td colspan="6" class="muted">No patients{% if q %} match “{{ q }}”{% endif %}.</td></tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% include "documents/_pager.html" %}
+{% endblock %}

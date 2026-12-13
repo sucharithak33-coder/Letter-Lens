@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}{{ title }}{% endblock %}
+{% block content %}
+<div class="card narrow wide">
+  <h1>{{ title }}</h1>
+  <form method="post" class="form-grid">{% csrf_token %}
+    {{ form.non_field_errors }}
+    {% for field in form %}
+      <div class="field {% if field.field.widget.input_type == 'checkbox' %}check{% endif %}">
+        {{ field.label_tag }} {{ field }}
+        {% if field.help_text %}<small class="muted">{{ field.help_text }}</small>{% endif %}
+        {{ field.errors }}
+      </div>
+    {% endfor %}
+    <div class="actions"><button class="btn primary">Save</button>
+      <a class="btn" href="{% if patient %}{{ patient.get_absolute_url }}{% else %}{% url 'patients:list' %}{% endif %}">Cancel</a></div>
+  </form>
+</div>
+{% endblock %}

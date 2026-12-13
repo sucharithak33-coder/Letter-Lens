@@ -1,0 +1,89 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Documents{% endblock %}
+{% block bodyclass %}app{% endblock %}
+{% block content %}
+<div id="workspace" class="ws nodoc" data-user-id="{{ user.pk }}" data-snomed="{{ snomed_installed|yesno:'1,0' }}" data-csrf="{{ csrf_token }}">
+
+  <!-- Folders -->
+  <nav class="ws-folders" id="folders">
+    <div class="folders-head">
+      <button id="poll" class="btn primary small full" title="Collect new letters from the inbox and read them">Check for new letters</button>
+      <a class="btn small full" href="{% url 'documents:upload' %}">Upload a letter</a>
+    </div>
+    {% for key, label in folders %}
+      {% if key == "safeguarding" %}<div class="folder-group">Routed inboxes</div>{% endif %}
+      {% if key == "exceptions" %}<div class="folder-group"></div>{% endif %}
+      <button class="folder" data-folder="{{ key }}"><span>{{ label }}</span><span class="count" data-count="{{ key }}"></span></button>
+    {% endfor %}
+  </nav>
+
+  <!-- The post -->
+  <section class="ws-list">
+    <div class="list-head">
+      <h2 id="folder-title">My inbox</h2>
+      <input id="list-search" type="search" placeholder="Search subject, sender, patient or NHS number">
+    </div>
+    <div id="list" class="ws-items"></div>
+  </section>
+
+  <!-- The letter -->
+  <section class="ws-doc">
+    <div id="empty" class="ws-empty"><div class="empty-icon">✉</div><div>Select a letter to read it</div></div>
+    <div id="doc" class="ws-doc-inner" hidden>
+      <header class="dochead">
+        <div id="patient" class="patient"></div>
+        <div class="head-actions">
+          <div id="owner" class="owner"></div>
+          <div class="menu-wrap">
+            <button id="more" class="iconbtn" title="More actions">⋯</button>
+            <div id="more-menu" class="menu" hidden></div>
+          </div>
+        </div>
+      </header>
+      <div id="banner"></div>
+      <div id="tools" class="toolbar" hidden>
+        <div class="tools" role="toolbar">
+          <button data-tool="select" title="Select text, then choose what to do with it">Select</button>
+          <button data-tool="highlight" title="Select text to highlight it in the chosen colour">Highlight</button>
+          <button data-tool="note" title="Click on the letter to write a note">Note</button>
+          <button data-tool="code" title="Drag a box around text to code it with SNOMED CT">Code box</button>
+          <button data-tool="redact" title="Drag a box to black it out on copies">Redact</button>
+        </div>
+        <div id="swatches" class="swatches"></div>
+      </div>
+      <div class="viewbar">
+        <span id="doc-subject" class="small ellipsis"></span>
+        <span class="spacer"></span>
+        <button id="zoom-out" class="iconbtn" title="Zoom out">−</button>
+        <button id="zoom-reset" class="btn tiny ghost" title="Fit to width">100%</button>
+        <button id="zoom-in" class="iconbtn" title="Zoom in">+</button>
+        <span id="pagecount" class="small muted"></span>
+      </div>
+      <div id="pages" class="pages"></div>
+      <div id="hint" class="hint small"></div>
+    </div>
+  </section>
+
+  <!-- The work -->
+  <aside class="ws-rail">
+    <nav class="railtabs">
+      <button data-tab="details" class="active">Details</button>
+      <button data-tab="history">History</button>
+    </nav>
+    <div id="rail-details" class="rail-body"></div>
+    <div id="rail-history" class="rail-body" hidden></div>
+  </aside>
+</div>
+
+<div id="selmenu" class="selmenu" hidden></div>
+<div id="hovercard" class="hovercard" hidden></div>
+<div id="popover" class="popover" hidden></div>
+<div id="modal" class="modal" hidden><div class="modal-card" id="modal-card"></div></div>
+
+<script id="inbox-titles" type="application/json">{{ inbox_titles|safe }}</script>
+<script id="kind-titles" type="application/json">{{ kind_titles|safe }}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script>pdfjsLib.GlobalWorkerOptions.workerSrc = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";</script>
+<script src="{% static 'js/workspace.js' %}?v=7"></script>
+{% endblock %}

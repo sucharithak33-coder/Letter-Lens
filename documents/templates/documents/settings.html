@@ -1,0 +1,111 @@
+{% extends "base.html" %}
+{% block title %}Settings{% endblock %}
+{% block content %}
+<div class="page-head">
+  <div>
+    <h1>Settings</h1>
+    <p class="muted">How LetterLens handles incoming letters for the practice.
+      {% if policy.updated_by %}Last changed by {{ policy.updated_by.get_full_name|default:policy.updated_by.get_username }} on {{ policy.updated_at|date:"d M Y, H:i" }}.{% endif %}</p>
+  </div>
+</div>
+
+<nav class="settings-tabs">
+  <a href="?tab=automations" class="{% if tab == 'automations' %}active{% endif %}">When a letter arrives</a>
+  <a href="?tab=workflow" class="{% if tab == 'workflow' %}active{% endif %}">Workflow</a>
+  <a href="?tab=model" class="{% if tab == 'model' %}active{% endif %}">Model confidence</a>
+  <a href="?tab=snomed" class="{% if tab == 'snomed' %}active{% endif %}">SNOMED CT</a>
+</nav>
+
+{% if tab == "automations" %}
+<form method="post" class="card">{% csrf_token %}<input type="hidden" name="section" value="automations">
+  <h2>Which inboxes letters are sent to</h2>
+  <p class="section-intro">Every letter is always in the practice inbox. These inboxes are extra, decided by what the letter describes rather than who sent it, and stay off until you turn them on.</p>
+  {% for a in routing %}
+    <div class="settings-row">
+      <input type="checkbox" class="switch" name="{{ a.key }}-enabled" {% if a.enabled %}checked{% endif %}>
+      <div><strong>{{ a.label }}</strong><div class="help">{{ a.help }}</div></div>
+    </div>
+  {% endfor %}
+
+  <h2 style="margin-top:2rem">Reading and highlighting</h2>
+  <p class="section-intro">The models trained on annotated letters decide what each sentence is. These switches choose which kinds of finding are kept, and the colour each kind is highlighted in.</p>
+  {% for a in reading %}
+    <div class="settings-row {% if a.depends_on %}child{% endif %}">
+      <input type="checkbox" class="switch" name="{{ a.key }}-enabled" {% if a.enabled %}checked{% endif %}>
+      <div>
+        <strong>{{ a.label }}</strong><div class="help">{{ a.help }}</div>
+        {% if a.depends_on and not a.active and a.enabled %}<div class="small warn-text">Turn on the setting above it first.</div>{% endif %}
+        {% if a.marks %}
+          <div class="colour-pick">
+            {% for hex, name in palette %}
+              <label title="{{ name }}"><input type="radio" name="{{ a.key }}-colour" value="{{ hex }}" {% if a.colour|lower == hex|lower %}checked{% endif %}><span class="swatch" style="background:{{ hex }}"></span></label>
+            {% endfor %}
+            <span class="sample" style="background:{{ a.colour }}">Example highlighted text</span>
+          </div>
+        {% endif %}
+      </div>
+    </div>
+  {% endfor %}
+  <div class="row end"><button class="btn primary">Save changes</button></div>
+</form>
+
+{% elif tab == "workflow" %}
+<form method="post" class="card">{% csrf_token %}<input type="hidden" name="section" value="workflow">
+  <h2>Moving letters between inboxes</h2>
+  <p class="section-intro">Letters arrive in the shared practice inbox, where anyone can read them. Pressing <strong>Start filing</strong> moves a letter into your own inbox and off everyone else's list, so two people never file the same letter, and switches on the marking tools. <strong>Complete</strong> files it to the patient's record. A letter sent to a routed inbox, such as Safeguarding, is worked and finished there separately.</p>
+  {% for w in workflow %}
+    <div class="settings-row">
+      <input type="checkbox" class="switch" name="{{ w.key }}" {% if w.enabled %}checked{% endif %}>
+      <div><strong>{{ w.label }}</strong><div class="help">{{ w.help }}</div></div>
+    </div>
+  {% endfor %}
+  <div class="row end"><button class="btn primary">Save changes</button></div>
+</form>
+
+{% elif tab == "model" %}
+<form method="post" class="card">{% csrf_token %}<input type="hidden" name="section" value="model">
+  <h2>How sure the routing model must be</h2>
+  <p class="section-intro">For each letter the routing model gives the chance that it belongs in each inbox. A letter is sent to an inbox only when the chance is at or above the threshold you set here. A lower threshold means fewer letters are missed but more are sent wrongly; safeguarding and mental health start low because a missed letter costs far more than a wrong one. Letters that come close but stay below are offered on the letter for a person to send in one click.</p>
+  {% for t in thresholds %}
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:1.5rem;padding:.9rem 0;border-top:1px solid var(--line, #e5e5e5)">
+      <div style="flex:1"><strong>{{ t.title }}</strong><div class="help">{{ t.detail }}</div></div>
+      <div style="display:flex;gap:.5rem;align-items:center;white-space:nowrap">
+        <input type="number" name="threshold-{{ t.inbox }}" min="5" max="95" step="5" value="{{ t.value }}" style="width:5rem"> %
+        <span class="small muted">default {{ t.default }}%</span>
+      </div>
+    </div>
+  {% endfor %}
+  <div class="row end"><button class="btn primary">Save thresholds</button></div>
+</form>
+<div class="card">
+  <h2>The trained models</h2>
+  {% if model_info %}
+    <p><span class="tag ok">Trained</span> on {{ model_info.trained_at|slice:":10" }} from {{ model_info.letters.train }} training letters ({{ model_info.letters.dev }} for validation, {{ model_info.letters.test }} kept back for testing).</p>
+    <ul class="small">
+      <li>Findings: a spaCy named entity recognition model.</li>
+      <li>Certainty of each diagnosis: a TF-IDF + logistic regression classifier.</li>
+      <li>Routing: {% if model_info.routing_model == "spacy" %}a spaCy text classifier{% else %}TF-IDF + logistic regression{% endif %}, chosen because it scored better on the validation letters.</li>
+    </ul>
+  {% else %}
+    <p><span class="tag warn">Not trained</span> Letters cannot be read until the models are trained.</p>
+  {% endif %}
+  <p class="small muted">The models are trained in <code>notebooks/02_training.ipynb</code> and measured in <code>notebooks/03_evaluation.ipynb</code>. Run the training notebook again to retrain them.</p>
+</div>
+
+{% else %}
+<div class="card">
+  <h2>SNOMED CT</h2>
+  <p>{% if snomed_count %}<span class="tag ok">Installed</span> {{ snomed_count|floatformat:0 }} concepts available for coding.{% else %}<span class="tag warn">Not installed</span> Codes cannot be added until a release is installed.{% endif %}</p>
+  <p class="section-intro">The small primary care cluster list is installed by default. For full coding, with every diagnosis and procedure and synonyms such as “COPD” and “heart attack”, install the full UK edition from NHS England's TRUD service. It is free for use in the UK.</p>
+  <ol class="steps">
+    <li>Create a free account at <a href="https://isd.digital.nhs.uk/trud/user/guest/group/0/home" target="_blank" rel="noopener">isd.digital.nhs.uk/trud</a> and sign in.</li>
+    <li>Open <a href="https://isd.digital.nhs.uk/trud/users/guest/filters/0/categories/26/items/1799/releases" target="_blank" rel="noopener">SNOMED CT UK Monolith Edition, RF2: Snapshot</a> (TRUD item 1799). Press <strong>Subscribe</strong> and accept the licence. Subscriptions are usually approved within a day.</li>
+    <li>Download the latest release (a large .zip) and put it in <code>letterlens/data/snomed/</code>. Leave it zipped.</li>
+    <li>In the terminal, run the command below. It takes a few minutes and replaces the current list.</li>
+  </ol>
+  <div class="code-block">cd "/Users/mac/Desktop/Sucharite /letterlens"
+python3 manage.py import_snomed --rf2 data/snomed/&lt;the downloaded file&gt;.zip</div>
+  <p class="small muted" style="margin-top:1rem">The Monolith edition is international SNOMED CT plus the UK clinical and drug extensions in one file. If you only need clinical terms, <a href="https://isd.digital.nhs.uk/trud/users/guest/filters/0/categories/26/items/101/releases" target="_blank" rel="noopener">SNOMED CT UK Clinical Edition (TRUD item 101)</a> works the same way. LetterLens keeps only active concepts in the clinical hierarchies (disorders, findings, procedures, observable entities and situations) with all their synonyms.</p>
+</div>
+{% endif %}
+{% endblock %}

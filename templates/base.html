@@ -1,0 +1,32 @@
+{% load static %}<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}LetterLens{% endblock %} · LetterLens</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{% static 'css/app.css' %}?v=6">
+</head>
+<body class="{% block bodyclass %}{% endblock %}">
+  <header class="topbar">
+    <a class="brand" href="{% url 'documents:workspace' %}"><span class="logo">L</span>LetterLens</a>
+    {% if user.is_authenticated %}
+      <nav>
+        <a href="{% url 'documents:workspace' %}" class="{% if request.resolver_match.url_name == 'workspace' %}active{% endif %}">Documents</a>
+        <a href="{% url 'patients:list' %}" class="{% if request.resolver_match.app_name == 'patients' %}active{% endif %}">Patients</a>
+        <a href="{% url 'documents:settings' %}" class="{% if request.resolver_match.url_name == 'settings' %}active{% endif %}">Settings</a>
+      </nav>
+      <form method="post" action="{% url 'logout' %}" class="account">{% csrf_token %}
+        <span class="avatar">{{ user.get_username|slice:":1"|upper }}</span>
+        <span class="small">{{ user.get_full_name|default:user.get_username }}</span>
+        <button class="btn ghost small">Sign out</button>
+      </form>
+    {% endif %}
+  </header>
+  <main>
+    {% for message in messages %}<div class="flash {{ message.tags }}">{{ message }}</div>{% endfor %}
+    {% block content %}{% endblock %}
+  </main>
+</body>
+</html>

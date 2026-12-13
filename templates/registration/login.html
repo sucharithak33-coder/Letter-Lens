@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Sign in{% endblock %}
+{% block content %}
+<div class="card narrow">
+  <h1>Sign in to LetterLens</h1>
+  <p class="muted small">Your LetterLens account, not your email. Create one with <code>python manage.py createsuperuser</code>.</p>
+  <form method="post">{% csrf_token %}
+    {{ form.as_p }}
+    <button class="btn primary">Sign in</button>
+  </form>
+</div>
+{% endblock %}

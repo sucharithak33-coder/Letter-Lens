@@ -1,0 +1,4 @@
+letter,type,inbox,error,chance,set,referral wording
+L0004,discharge_summary,referral,sent wrongly,0.96,train,"Already referred to the respiratory nurse specialists by the ward team, who will contact the"
+L0020,discharge_summary,referral,sent wrongly,0.52,train,"Already referred to the respiratory nurse specialists by the ward team, who will contact the"
+L0199,discharge_summary,referral,sent wrongly,0.59,train,"Already referred to the respiratory nurse specialists by the ward team, who will contact the"

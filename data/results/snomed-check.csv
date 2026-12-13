@@ -1,0 +1,17 @@
+diagnosis,concept_id,term,correct (yes/no)
+Acute exacerbation of COPD,195951007,Acute exacerbation of chronic obstructive pulmonary disease (disorder),yes
+acute stress reaction,67195008,Acute stress disorder (disorder),yes
+Community-acquired pneumonia,385093006,Community acquired pneumonia (disorder),yes
+decompensated heart failure,424404003,Decompensated chronic heart failure (disorder),yes
+first episode psychosis,1127191000000108,First episode psychosis (finding),yes
+inflammatory arthritis,3723001,Arthritis (disorder),yes
+Intentional overdose of paracetamol,242824002,Intentional paracetamol overdose (disorder),yes
+irritable bowel syndrome,10743008,Irritable bowel syndrome (disorder),yes
+Lower gastrointestinal bleed,87763006,Lower gastrointestinal hemorrhage (disorder),yes
+Mild hypothermia,386689009,Hypothermia (finding),yes
+moderate depressive episode,15639000,"Moderate major depression, single episode (disorder)",yes
+Paranoid schizophrenia (F20.0),64905009,Paranoid schizophrenia (disorder),yes
+Partial-thickness scald to the left forearm and hand,285142001,Self-scalding (finding),no
+pulmonary embolism,59282003,Pulmonary embolism (disorder),yes
+"Schizoaffective disorder, depressive type (F25.1)",84760002,"Schizoaffective disorder, depressive type (disorder)",yes
+transient ischaemic attack,266257000,Transient ischemic attack (disorder),yes

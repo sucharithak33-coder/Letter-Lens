@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Upload a letter{% endblock %}
+{% block content %}
+<div class="card narrow">
+  <h1>Upload a letter</h1>
+  <p class="muted">Letters normally arrive from the inbox automatically. Use this for a one-off file — PDF, Word (.docx) or text.</p>
+  <form method="post" enctype="multipart/form-data">{% csrf_token %}
+    <p><label>File</label><input type="file" name="file" required accept=".pdf,.docx,.txt"></p>
+    <p><label>Sender (optional)</label><input name="sender" maxlength="300"></p>
+    <button class="btn primary">Upload and read</button>
+    <a class="btn" href="{% url 'documents:workspace' %}">Cancel</a>
+  </form>
+</div>
+{% endblock %}

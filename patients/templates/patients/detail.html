@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block title %}{{ patient.full_name }}{% endblock %}
+{% block content %}
+<div class="page-head">
+  <div>
+    <h1>{{ patient.full_name }} {% if patient.deceased %}<span class="tag danger">Deceased{% if patient.date_of_death %} {{ patient.date_of_death|date:"d M Y" }}{% endif %}</span>{% endif %}</h1>
+    <p class="muted">NHS <span class="mono">{{ patient.nhs_number_display }}</span> · Born {{ patient.date_of_birth|date:"d M Y" }} · {{ patient.get_sex_display }}</p>
+  </div>
+  <a class="btn" href="{% url 'patients:edit' patient.pk %}">Edit details</a>
+</div>
+<div class="grid2">
+  <section class="card">
+    <h2>Details</h2>
+    <dl class="dl">
+      <dt>Address</dt><dd>{{ patient.address_line|default:"—" }}{% if patient.city %}, {{ patient.city }}{% endif %} {{ patient.postcode }}</dd>
+      <dt>Phone</dt><dd>{{ patient.phone|default:"—" }}</dd>
+      <dt>Email</dt><dd>{{ patient.email|default:"—" }}</dd>
+      <dt>Registered</dt><dd>{{ patient.is_active|yesno:"Yes,No — has left" }}</dd>
+    </dl>
+  </section>
+  <section class="card">
+    <h2>Documents ({{ documents|length }})</h2>
+    <table class="table compact">
+      <thead><tr><th>Received</th><th>Letter</th><th>Status</th></tr></thead>
+      <tbody>
+      {% for d in documents %}
+        <tr>
+          <td>{{ d.received_at|date:"d M Y" }}</td>
+          <td><a href="{{ d.get_absolute_url }}">{{ d }}</a><div class="muted small">{{ d.sender }}</div></td>
+          <td>{% if d.filed_at %}<span class="tag approved">Filed {{ d.filed_at|date:"d M Y" }}</span>{% else %}<span class="tag pending">Not filed</span>{% endif %}</td>
+        </tr>
+      {% empty %}
+        <tr><td colspan="3" class="muted">No letters for this patient yet.</td></tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </section>
+</div>
+{% endblock %}

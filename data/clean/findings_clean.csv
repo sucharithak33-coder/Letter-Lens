@@ -1,0 +1,796 @@
+letter_id,kind,text,certainty
+L0001,diagnosis,cellulitis of the left lower limb,confirmed
+L0001,diagnosis,transient ischaemic attack,suspected
+L0001,medication_action,Furosemide increased to 40mg once daily — GP to review the dose in two weeks,
+L0001,medication_action,"Bisoprolol 2.5mg once daily — started on the ward, please add to repeat prescription",
+L0001,medication_no_action,"Ramipril 5mg once daily — already on repeat prescription, no change",
+L0001,referral_to_make,Please refer to the heart failure specialist nurse service,
+L0001,referral_to_make,Please consider referral to pulmonary rehabilitation,
+L0001,already_done_elsewhere,An echocardiogram has been requested by the ward; the department will contact the patient directly,
+L0002,diagnosis,cellulitis of the left lower limb,confirmed
+L0002,diagnosis,pulmonary embolism,suspected
+L0002,medication_action,Furosemide increased to 40mg once daily — GP to review the dose in two weeks,
+L0002,medication_action,"Omeprazole 20mg once daily — no ongoing indication, please consider stopping",
+L0002,medication_no_action,"Atorvastatin 20mg once daily — continued, no change",
+L0002,referral_to_make,Please refer to the heart failure specialist nurse service,
+L0002,already_done_elsewhere,An echocardiogram has been requested by the ward; the department will contact the patient directly,
+L0002,already_done_elsewhere,"Already referred to the respiratory nurse specialists by the ward team, who will contact the patient",
+L0003,diagnosis,lower gastrointestinal bleed,confirmed
+L0003,diagnosis,decompensated heart failure,possible
+L0003,medication_action,"Bisoprolol 2.5mg once daily — started on the ward, please add to repeat prescription",
+L0003,medication_action,Furosemide increased to 40mg once daily — GP to review the dose in two weeks,
+L0003,medication_no_action,Clarithromycin 500mg twice daily for 5 days — course completed on the ward,
+L0003,test_to_do,Please repeat urea and electrolytes in one week,
+L0003,referral_to_make,Please refer to the heart failure specialist nurse service,
+L0003,already_done_elsewhere,"Already referred to the respiratory nurse specialists by the ward team, who will contact the patient",
+L0004,diagnosis,community-acquired pneumonia,confirmed
+L0004,diagnosis,transient ischaemic attack,suspected
+L0004,medication_action,"Omeprazole 20mg once daily — no ongoing indication, please consider stopping",
+L0004,medication_action,"Bisoprolol 2.5mg once daily — started on the ward, please add to repeat prescription",
+L0004,medication_no_action,"Ramipril 5mg once daily — already on repeat prescription, no change",
+L0004,test_to_do,Please repeat full blood count in two weeks to confirm resolution,
+L0004,test_to_do,Please repeat urea and electrolytes in one week,
+L0004,already_done_elsewhere,"Already referred to the respiratory nurse specialists by the ward team, who will contact the patient",
+L0005,diagnosis,cellulitis of the left lower limb,confirmed
+L0005,diagnosis,iron deficiency anaemia,possible
+L0005,medication_action,Furosemide increased to 40mg once daily — GP to review the dose in two weeks,
+L0005,medication_no_action,Clarithromycin 500mg twice daily for 5 days — course completed on the ward,
+L0005,medication_no_action,"Ramipril 5mg once daily — already on repeat prescription, no change",
+L0005,test_to_do,Please repeat urea and electrolytes in one week,
+L0005,referral_to_make,Please consider referral to pulmonary rehabilitation,
+L0005,already_done_elsewhere,"Already referred to the respiratory nurse specialists by the ward team, who will contact the patient",
+L0006,diagnosis,acute exacerbation of COPD,confirmed
+L0006,diagnosis,iron deficiency anaemia,possible
+L0006,medication_action,Furosemide increased to 40mg once daily — GP to review the dose in two weeks,
+L0006,medication_no_action,"Ramipril 5mg once daily — already on repeat prescription, no change",
+L0006,medication_no_action,"Atorvastatin 20mg once daily — continued, no change",
+L0006,referral_to_make,Please refer to the heart failure specialist nurse service,
+L0006,already_done_elsewhere,An echocardiogram has been requested by the ward; the department will contact the patient directly,
+L0006,already_done_elsewhere,"Already referred to the respiratory nurse specialists by the ward team, who will contact the patient",
+L0007,diagnosis,cellulitis of the left lower limb,confirmed
+L0007,diagnosis,decompensated heart failure,possible
+L0007,medication_action,"Bisoprolol 2.5mg once daily — started on the ward, please add to repeat prescription",
+L0007,medication_no_action,"Ramipril 5mg once daily — already on repeat prescription, no change",
+L0007,medication_no_action,Clarithromycin 500mg twice daily for 5 days — course completed on the ward,
+L0007,test_to_do,Please repeat full blood count in two weeks to confirm resolution,
+L0007,referral_to_make,Please consider referral to pulmonary rehabilitation,
+L0007,already_done_elsewhere,"Already referred to the respiratory nurse specialists by the ward team, who will contact the patient",
+L0008,diagnosis,lower gastrointestinal bleed,confirmed
+L0008,diagnosis,iron deficiency anaemia,possible
+L0008,medication_action,"Bisoprolol 2.5mg once daily — started on the ward, please add to repeat prescription",
+L0008,medication_no_action,Clarithromycin 500mg twice daily for 5 days — course completed on the ward,
+L0008,medication_no_action,"Ramipril 5mg once daily — already on repeat prescription, no change",
+L0008,test_to_do,Please repeat urea and electrolytes in one week,
+L0008,referral_to_make,Please refer to the heart failure specialist nurse service,
+L0008,already_done_elsewhere,An echocardiogram has been requested by the ward; the department will contact the patient directly,
+L0009,diagnosis,cellulitis of the left lower limb,confirmed
+L0009,diagnosis,transient ischaemic attack,suspected
+L0009,medication_action,"Bisoprolol 2.5mg once daily — started on the ward, please add to repeat prescription",
+L0009,medication_action,Furosemide increased to 40mg once daily — GP to review the dose in two weeks,
+L0009,medication_no_action,Clarithromycin 500mg twice daily for 5 days — course completed on the ward,
+L0009,test_to_do,Please repeat full blood count in two weeks to confirm resolution,
+L0009,referral_to_make,Please refer to the heart failure specialist nurse service,
+L0009,already_done_elsewhere,"Already referred to the respiratory nurse specialists by the ward team, who will contact the patient",
+L0010,diagnosis,community-acquired pneumonia,confirmed
+L0010,diagnosis,decompensated heart failure,possible
+L0010,medication_action,Furosemide increased to 40mg once daily — GP to review the dose in two weeks,
+L0010,medication_action,"Bisoprolol 2.5mg once daily — started on the ward, please add to repeat prescription",
+L0010,medication_no_action,"Atorvastatin 20mg once daily — continued, no change",
+L0010,referral_to_make,Please consider referral to pulmonary rehabilitation,
+L0010,already_done_elsewhere,"Already referred to the respiratory nurse specialists by the ward team, who will contact the patient",
+L0010,already_done_elsewhere,An echocardiogram has been requested by the ward; the department will contact the patient directly,
+L0011,diagnosis,community-acquired pneumonia,confirmed
+L0011,diagnosis,transient ischaemic attack,suspected
+L0011,medication_action,"Bisoprolol 2.5mg once daily — started on the ward, please add to repeat prescription",
+L0011,medication_action,Furosemide increased to 40mg once daily — GP to review the dose in two weeks,
+L0011,medication_no_action,"Ramipril 5mg once daily — already on repeat prescription, no change",
+L0011,referral_to_make,Please refer to the heart failure specialist nurse service,
+L0011,referral_to_make,Please consider referral to pulmonary rehabilitation,
+L0011,already_done_elsewhere,An echocardiogram has been requested by the ward; the department will contact the patient directly,
+L0012,diagnosis,acute exacerbation of COPD,confirmed
+L0012,diagnosis,decompensated heart failure,possible
+L0012,medication_action,"Omeprazole 20mg once daily — no ongoing indication, please consider stopping",
+L0012,medication_action,Furosemide increased to 40mg once daily — GP to review the dose in two weeks,
+L0012,medication_no_action,"Atorvastatin 20mg once daily — continued, no change",
+L0012,referral_to_make,Please refer to the heart failure specialist nurse service,
+L0012,already_done_elsewhere,An echocardiogram has been requested by the ward; the department will contact the patient directly,
+L0012,already_done_elsewhere,"Already referred to the respiratory nurse specialists by the ward team, who will contact the patient",
+L0013,diagnosis,community-acquired pneumonia,confirmed
+L0013,diagnosis,decompensated heart failure,possible
+L0013,medication_action,"Omeprazole 20mg once daily — no ongoing indication, please consider stopping",
+L0013,medication_action,Furosemide increased to 40mg once daily — GP to review the dose in two weeks,
+L0013,medication_no_action,"Atorvastatin 20mg once daily — continued, no change",
+L0013,test_to_do,Please repeat full blood count in two weeks to confirm resolution,
+L0013,referral_to_make,Please consider referral to pulmonary rehabilitation,
+L0013,already_done_elsewhere,"Already referred to the respiratory nurse specialists by the ward team, who will contact the patient",
+L0014,diagnosis,acute exacerbation of COPD,confirmed
+L0014,diagnosis,iron deficiency anaemia,possible
+L0014,medication_action,"Bisoprolol 2.5mg once daily — started on the ward, please add to repeat prescription",
+L0014,medication_no_action,"Ramipril 5mg once daily — already on repeat prescription, no change",
+L0014,medication_no_action,Clarithromycin 500mg twice daily for 5 days — course completed on the ward,
+L0014,test_to_do,Please repeat urea and electrolytes in one week,
+L0014,referral_to_make,Please refer to the heart failure specialist nurse service,
+L0014,already_done_elsewhere,"Already referred to the respiratory nurse specialists by the ward team, who will contact the patient",
+L0015,diagnosis,community-acquired pneumonia,confirmed
+L0015,diagnosis,pulmonary embolism,suspected
+L0015,medication_action,"Bisoprolol 2.5mg once daily — started on the ward, please add to repeat prescription",
+L0015,medication_action,"Omeprazole 20mg once daily — no ongoing indication, please consider stopping",
+L0015,medication_no_action,"Atorvastatin 20mg once daily — continued, no change",
+L0015,referral_to_make,Please consider referral to pulmonary rehabilitation,
+L0015,referral_to_make,Please refer to the heart failure specialist nurse service,
+L0015,already_done_elsewhere,"Already referred to the respiratory nurse specialists by the ward team, who will contact the patient",
+L0016,diagnosis,acute exacerbation of COPD,confirmed
+L0016,diagnosis,pulmonary embolism,suspected
+L0016,medication_action,"Omeprazole 20mg once daily — no ongoing indication, please consider stopping",
+L0016,medication_no_action,Clarithromycin 500mg twice daily for 5 days — course completed on the ward,
+L0016,medication_no_action,"Ramipril 5mg once daily — already on repeat prescription, no change",
+L0016,referral_to_make,Please consider referral to pulmonary rehabilitation,
+L0016,already_done_elsewhere,"Already referred to the respiratory nurse specialists by the ward team, who will contact the patient",
+L0016,already_done_elsewhere,An echocardiogram has been requested by the ward; the department will contact the patient directly,
+L0017,diagnosis,acute exacerbation of COPD,confirmed
+L0017,diagnosis,decompensated heart failure,possible
+L0017,medication_action,Furosemide increased to 40mg once daily — GP to review the dose in two weeks,
+L0017,medication_no_action,Clarithromycin 500mg twice daily for 5 days — course completed on the ward,
+L0017,medication_no_action,"Ramipril 5mg once daily — already on repeat prescription, no change",
+L0017,test_to_do,Please repeat urea and electrolytes in one week,
+L0017,referral_to_make,Please refer to the heart failure specialist nurse service,
+L0017,already_done_elsewhere,"Already referred to the respiratory nurse specialists by the ward team, who will contact the patient",
+L0018,diagnosis,cellulitis of the left lower limb,confirmed
+L0018,diagnosis,iron deficiency anaemia,possible
+L0018,medication_action,"Omeprazole 20mg once daily — no ongoing indication, please consider stopping",
+L0018,medication_action,Furosemide increased to 40mg once daily — GP to review the dose in two weeks,
+L0018,medication_no_action,"Ramipril 5mg once daily — already on repeat prescription, no change",
+L0018,referral_to_make,Please refer to the heart failure specialist nurse service,
+L0018,already_done_elsewhere,An echocardiogram has been requested by the ward; the department will contact the patient directly,
+L0018,already_done_elsewhere,"Already referred to the respiratory nurse specialists by the ward team, who will contact the patient",
+L0019,diagnosis,community-acquired pneumonia,confirmed
+L0019,diagnosis,pulmonary embolism,suspected
+L0019,medication_action,Furosemide increased to 40mg once daily — GP to review the dose in two weeks,
+L0019,medication_no_action,Clarithromycin 500mg twice daily for 5 days — course completed on the ward,
+L0019,medication_no_action,"Atorvastatin 20mg once daily — continued, no change",
+L0019,test_to_do,Please repeat full blood count in two weeks to confirm resolution,
+L0019,referral_to_make,Please refer to the heart failure specialist nurse service,
+L0019,already_done_elsewhere,An echocardiogram has been requested by the ward; the department will contact the patient directly,
+L0020,diagnosis,cellulitis of the left lower limb,confirmed
+L0020,diagnosis,iron deficiency anaemia,possible
+L0020,medication_action,"Bisoprolol 2.5mg once daily — started on the ward, please add to repeat prescription",
+L0020,medication_action,Furosemide increased to 40mg once daily — GP to review the dose in two weeks,
+L0020,medication_no_action,"Atorvastatin 20mg once daily — continued, no change",
+L0020,test_to_do,Please repeat full blood count in two weeks to confirm resolution,
+L0020,already_done_elsewhere,An echocardiogram has been requested by the ward; the department will contact the patient directly,
+L0020,already_done_elsewhere,"Already referred to the respiratory nurse specialists by the ward team, who will contact the patient",
+L0021,diagnosis,osteoarthritis of the right knee,confirmed
+L0021,medication_action,Please start mebeverine 135mg three times a day before meals,
+L0021,medication_no_action,Levothyroxine 100 micrograms once daily — continue at the current dose,
+L0021,test_to_do,Please check HbA1c and renal function in three months,
+L0021,already_done_elsewhere,Referred for an echocardiogram; the department will contact the patient directly,
+L0022,diagnosis,irritable bowel syndrome,possible
+L0022,medication_action,Please consider stopping naproxen in view of the reduced renal function,
+L0022,medication_no_action,"Metformin 1g twice daily — continue, no change",
+L0022,test_to_do,Please check HbA1c and renal function in three months,
+L0022,already_done_elsewhere,Referred for an echocardiogram; the department will contact the patient directly,
+L0023,diagnosis,inflammatory arthritis,suspected
+L0023,medication_action,Please consider stopping naproxen in view of the reduced renal function,
+L0023,medication_no_action,"Metformin 1g twice daily — continue, no change",
+L0023,test_to_do,Please check HbA1c and renal function in three months,
+L0023,already_done_elsewhere,"Rheumatoid factor and anti-CCP antibodies requested today, to be reviewed in this clinic",
+L0024,medication_action,Please start mebeverine 135mg three times a day before meals,
+L0024,medication_no_action,"Metformin 1g twice daily — continue, no change",
+L0024,referral_to_make,Please consider referral to the community dietitian,
+L0024,already_done_elsewhere,Referred for an echocardiogram; the department will contact the patient directly,
+L0025,diagnosis,irritable bowel syndrome,possible
+L0025,medication_action,Please consider stopping naproxen in view of the reduced renal function,
+L0025,medication_no_action,Levothyroxine 100 micrograms once daily — continue at the current dose,
+L0025,referral_to_make,Please consider referral to the community dietitian,
+L0025,already_done_elsewhere,Referred for an echocardiogram; the department will contact the patient directly,
+L0026,diagnosis,irritable bowel syndrome,possible
+L0026,medication_action,Please start mebeverine 135mg three times a day before meals,
+L0026,medication_no_action,"Metformin 1g twice daily — continue, no change",
+L0026,test_to_do,Please check HbA1c and renal function in three months,
+L0027,diagnosis,irritable bowel syndrome,possible
+L0027,medication_action,Please start mebeverine 135mg three times a day before meals,
+L0027,medication_no_action,"Metformin 1g twice daily — continue, no change",
+L0027,referral_to_make,Please consider referral to the community dietitian,
+L0028,diagnosis,irritable bowel syndrome,possible
+L0028,medication_action,Please start mebeverine 135mg three times a day before meals,
+L0028,medication_no_action,Levothyroxine 100 micrograms once daily — continue at the current dose,
+L0028,test_to_do,Please check HbA1c and renal function in three months,
+L0029,medication_action,Please consider stopping naproxen in view of the reduced renal function,
+L0029,medication_no_action,"Metformin 1g twice daily — continue, no change",
+L0029,test_to_do,Please check HbA1c and renal function in three months,
+L0029,already_done_elsewhere,Repeat bloods will be taken in this clinic at the next review,
+L0030,diagnosis,irritable bowel syndrome,possible
+L0030,medication_action,Please start mebeverine 135mg three times a day before meals,
+L0030,medication_no_action,Levothyroxine 100 micrograms once daily — continue at the current dose,
+L0030,referral_to_make,Please consider referral to the community dietitian,
+L0030,already_done_elsewhere,Repeat bloods will be taken in this clinic at the next review,
+L0031,diagnosis,osteoarthritis of the right knee,confirmed
+L0031,medication_action,Please start mebeverine 135mg three times a day before meals,
+L0031,medication_no_action,"Metformin 1g twice daily — continue, no change",
+L0031,test_to_do,Please check HbA1c and renal function in three months,
+L0031,already_done_elsewhere,Referred for an echocardiogram; the department will contact the patient directly,
+L0032,diagnosis,osteoarthritis of the right knee,confirmed
+L0032,medication_action,Please start mebeverine 135mg three times a day before meals,
+L0032,medication_no_action,"Metformin 1g twice daily — continue, no change",
+L0032,test_to_do,Please check HbA1c and renal function in three months,
+L0032,already_done_elsewhere,Referred for an echocardiogram; the department will contact the patient directly,
+L0033,diagnosis,inflammatory arthritis,suspected
+L0033,medication_action,Please start mebeverine 135mg three times a day before meals,
+L0033,medication_no_action,Levothyroxine 100 micrograms once daily — continue at the current dose,
+L0033,test_to_do,Please check HbA1c and renal function in three months,
+L0033,already_done_elsewhere,"Rheumatoid factor and anti-CCP antibodies requested today, to be reviewed in this clinic",
+L0034,medication_action,Please consider stopping naproxen in view of the reduced renal function,
+L0034,medication_no_action,Levothyroxine 100 micrograms once daily — continue at the current dose,
+L0034,test_to_do,Please check HbA1c and renal function in three months,
+L0034,already_done_elsewhere,Repeat bloods will be taken in this clinic at the next review,
+L0035,medication_action,Please consider stopping naproxen in view of the reduced renal function,
+L0035,medication_no_action,"Metformin 1g twice daily — continue, no change",
+L0035,referral_to_make,Please consider referral to the community dietitian,
+L0035,already_done_elsewhere,Repeat bloods will be taken in this clinic at the next review,
+L0036,medication_action,Please consider stopping naproxen in view of the reduced renal function,
+L0036,medication_no_action,Levothyroxine 100 micrograms once daily — continue at the current dose,
+L0036,test_to_do,Please check HbA1c and renal function in three months,
+L0037,diagnosis,osteoarthritis of the right knee,confirmed
+L0037,medication_action,Please start mebeverine 135mg three times a day before meals,
+L0037,medication_no_action,Levothyroxine 100 micrograms once daily — continue at the current dose,
+L0037,referral_to_make,Please consider referral to the community dietitian,
+L0038,medication_action,Please start mebeverine 135mg three times a day before meals,
+L0038,medication_no_action,Levothyroxine 100 micrograms once daily — continue at the current dose,
+L0038,referral_to_make,Please consider referral to the community dietitian,
+L0039,diagnosis,inflammatory arthritis,suspected
+L0039,medication_action,Please consider stopping naproxen in view of the reduced renal function,
+L0039,medication_no_action,"Metformin 1g twice daily — continue, no change",
+L0039,referral_to_make,Please consider referral to the community dietitian,
+L0039,already_done_elsewhere,"Rheumatoid factor and anti-CCP antibodies requested today, to be reviewed in this clinic",
+L0040,diagnosis,irritable bowel syndrome,possible
+L0040,medication_action,Please start mebeverine 135mg three times a day before meals,
+L0040,medication_no_action,"Metformin 1g twice daily — continue, no change",
+L0040,referral_to_make,Please consider referral to the community dietitian,
+L0040,already_done_elsewhere,Repeat bloods will be taken in this clinic at the next review,
+L0061,diagnosis,partial-thickness scald to the left forearm and hand,confirmed
+L0061,medication_no_action,"Paracetamol oral suspension 120mg/5ml, 2.5ml up to four times a day as required — supplied for five days, no GP action needed",
+L0061,already_done_elsewhere,Already referred to children’s social care (Kingsmead MASH) by the ED safeguarding nurse on 4 October 2026; social care are arranging a strategy discussion,
+L0062,diagnosis,partial-thickness scald to the left forearm and hand,confirmed
+L0062,medication_no_action,"Paracetamol oral suspension 120mg/5ml, 2.5ml up to four times a day as required — supplied for five days, no GP action needed",
+L0062,already_done_elsewhere,Already referred to children’s social care (Kingsmead MASH) by the ED safeguarding nurse on 3 October 2026; social care are arranging a strategy discussion,
+L0063,diagnosis,partial-thickness scald to the left forearm and hand,confirmed
+L0063,medication_no_action,"Paracetamol oral suspension 120mg/5ml, 2.5ml up to four times a day as required — supplied for five days, no GP action needed",
+L0063,already_done_elsewhere,Already referred to children’s social care (Kingsmead MASH) by the ED safeguarding nurse on 12 October 2026; social care are arranging a strategy discussion,
+L0064,diagnosis,partial-thickness scald to the left forearm and hand,confirmed
+L0064,medication_no_action,"Paracetamol oral suspension 120mg/5ml, 2.5ml up to four times a day as required — supplied for five days, no GP action needed",
+L0064,already_done_elsewhere,Already referred to children’s social care (Kingsmead MASH) by the ED safeguarding nurse on 10 October 2026; social care are arranging a strategy discussion,
+L0065,diagnosis,partial-thickness scald to the left forearm and hand,confirmed
+L0065,medication_no_action,"Paracetamol oral suspension 120mg/5ml, 2.5ml up to four times a day as required — supplied for five days, no GP action needed",
+L0065,already_done_elsewhere,Already referred to children’s social care (Kingsmead MASH) by the ED safeguarding nurse on 14 October 2026; social care are arranging a strategy discussion,
+L0066,diagnosis,partial-thickness scald to the left forearm and hand,confirmed
+L0066,medication_no_action,"Paracetamol oral suspension 120mg/5ml, 2.5ml up to four times a day as required — supplied for five days, no GP action needed",
+L0066,already_done_elsewhere,Already referred to children’s social care (Kingsmead MASH) by the ED safeguarding nurse on 30 September 2026; social care are arranging a strategy discussion,
+L0067,diagnosis,partial-thickness scald to the left forearm and hand,confirmed
+L0067,medication_no_action,"Paracetamol oral suspension 120mg/5ml, 2.5ml up to four times a day as required — supplied for five days, no GP action needed",
+L0067,already_done_elsewhere,Already referred to children’s social care (Kingsmead MASH) by the ED safeguarding nurse on 30 September 2026; social care are arranging a strategy discussion,
+L0068,diagnosis,partial-thickness scald to the left forearm and hand,confirmed
+L0068,medication_no_action,"Paracetamol oral suspension 120mg/5ml, 2.5ml up to four times a day as required — supplied for five days, no GP action needed",
+L0068,already_done_elsewhere,Already referred to children’s social care (Kingsmead MASH) by the ED safeguarding nurse on 7 October 2026; social care are arranging a strategy discussion,
+L0069,diagnosis,partial-thickness scald to the left forearm and hand,confirmed
+L0069,medication_no_action,"Paracetamol oral suspension 120mg/5ml, 2.5ml up to four times a day as required — supplied for five days, no GP action needed",
+L0069,already_done_elsewhere,Already referred to children’s social care (Kingsmead MASH) by the ED safeguarding nurse on 30 September 2026; social care are arranging a strategy discussion,
+L0070,diagnosis,partial-thickness scald to the left forearm and hand,confirmed
+L0070,medication_no_action,"Paracetamol oral suspension 120mg/5ml, 2.5ml up to four times a day as required — supplied for five days, no GP action needed",
+L0070,already_done_elsewhere,Already referred to children’s social care (Kingsmead MASH) by the ED safeguarding nurse on 4 October 2026; social care are arranging a strategy discussion,
+L0071,diagnosis,partial-thickness scald to the left forearm and hand,confirmed
+L0071,medication_no_action,"Paracetamol oral suspension 120mg/5ml, 2.5ml up to four times a day as required — supplied for five days, no GP action needed",
+L0071,already_done_elsewhere,Already referred to children’s social care (Kingsmead MASH) by the ED safeguarding nurse on 4 October 2026; social care are arranging a strategy discussion,
+L0072,diagnosis,partial-thickness scald to the left forearm and hand,confirmed
+L0072,medication_no_action,"Paracetamol oral suspension 120mg/5ml, 2.5ml up to four times a day as required — supplied for five days, no GP action needed",
+L0072,already_done_elsewhere,Already referred to children’s social care (Kingsmead MASH) by the ED safeguarding nurse on 7 October 2026; social care are arranging a strategy discussion,
+L0073,diagnosis,partial-thickness scald to the left forearm and hand,confirmed
+L0073,medication_no_action,"Paracetamol oral suspension 120mg/5ml, 2.5ml up to four times a day as required — supplied for five days, no GP action needed",
+L0073,already_done_elsewhere,Already referred to children’s social care (Kingsmead MASH) by the ED safeguarding nurse on 5 October 2026; social care are arranging a strategy discussion,
+L0074,diagnosis,partial-thickness scald to the left forearm and hand,confirmed
+L0074,medication_no_action,"Paracetamol oral suspension 120mg/5ml, 2.5ml up to four times a day as required — supplied for five days, no GP action needed",
+L0074,already_done_elsewhere,Already referred to children’s social care (Kingsmead MASH) by the ED safeguarding nurse on 9 October 2026; social care are arranging a strategy discussion,
+L0075,diagnosis,partial-thickness scald to the left forearm and hand,confirmed
+L0075,medication_no_action,"Paracetamol oral suspension 120mg/5ml, 2.5ml up to four times a day as required — supplied for five days, no GP action needed",
+L0075,already_done_elsewhere,Already referred to children’s social care (Kingsmead MASH) by the ED safeguarding nurse on 7 October 2026; social care are arranging a strategy discussion,
+L0076,diagnosis,partial-thickness scald to the left forearm and hand,confirmed
+L0076,medication_no_action,"Paracetamol oral suspension 120mg/5ml, 2.5ml up to four times a day as required — supplied for five days, no GP action needed",
+L0076,already_done_elsewhere,Already referred to children’s social care (Kingsmead MASH) by the ED safeguarding nurse on 1 October 2026; social care are arranging a strategy discussion,
+L0077,diagnosis,partial-thickness scald to the left forearm and hand,confirmed
+L0077,medication_no_action,"Paracetamol oral suspension 120mg/5ml, 2.5ml up to four times a day as required — supplied for five days, no GP action needed",
+L0077,already_done_elsewhere,Already referred to children’s social care (Kingsmead MASH) by the ED safeguarding nurse on 17 October 2026; social care are arranging a strategy discussion,
+L0078,diagnosis,partial-thickness scald to the left forearm and hand,confirmed
+L0078,medication_no_action,"Paracetamol oral suspension 120mg/5ml, 2.5ml up to four times a day as required — supplied for five days, no GP action needed",
+L0078,already_done_elsewhere,Already referred to children’s social care (Kingsmead MASH) by the ED safeguarding nurse on 8 October 2026; social care are arranging a strategy discussion,
+L0079,diagnosis,partial-thickness scald to the left forearm and hand,confirmed
+L0079,medication_no_action,"Paracetamol oral suspension 120mg/5ml, 2.5ml up to four times a day as required — supplied for five days, no GP action needed",
+L0079,already_done_elsewhere,Already referred to children’s social care (Kingsmead MASH) by the ED safeguarding nurse on 21 October 2026; social care are arranging a strategy discussion,
+L0080,diagnosis,partial-thickness scald to the left forearm and hand,confirmed
+L0080,medication_no_action,"Paracetamol oral suspension 120mg/5ml, 2.5ml up to four times a day as required — supplied for five days, no GP action needed",
+L0080,already_done_elsewhere,Already referred to children’s social care (Kingsmead MASH) by the ED safeguarding nurse on 20 October 2026; social care are arranging a strategy discussion,
+L0081,diagnosis,intentional overdose of paracetamol,confirmed
+L0081,diagnosis,moderate depressive episode,suspected
+L0081,medication_action,Sertraline 50mg once daily — GP to review; please consider increasing to 100mg,
+L0081,medication_action,Please prescribe no more than seven days of medication at a time for the next month,
+L0081,medication_no_action,Combined oral contraceptive — no change,
+L0081,referral_to_make,Please consider referral to NHS Talking Therapies once the crisis team discharge them,
+L0081,already_done_elsewhere,Paracetamol level at four hours was below the treatment line and liver function was normal; no further bloods are needed,
+L0081,already_done_elsewhere,"Assessed by the liaison psychiatry team and already referred to the crisis resolution and home treatment team, who will contact the patient within 24 hours",
+L0082,diagnosis,intentional overdose of paracetamol,confirmed
+L0082,diagnosis,moderate depressive episode,suspected
+L0082,medication_action,Sertraline 50mg once daily — GP to review; please consider increasing to 100mg,
+L0082,medication_action,Please prescribe no more than seven days of medication at a time for the next month,
+L0082,medication_no_action,Combined oral contraceptive — no change,
+L0082,already_done_elsewhere,Paracetamol level at four hours was below the treatment line and liver function was normal; no further bloods are needed,
+L0082,already_done_elsewhere,"Assessed by the liaison psychiatry team and already referred to the crisis resolution and home treatment team, who will contact the patient within 24 hours",
+L0083,diagnosis,intentional overdose of paracetamol,confirmed
+L0083,diagnosis,moderate depressive episode,suspected
+L0083,medication_action,Sertraline 50mg once daily — GP to review; please consider increasing to 100mg,
+L0083,medication_action,Please prescribe no more than seven days of medication at a time for the next month,
+L0083,medication_no_action,Combined oral contraceptive — no change,
+L0083,already_done_elsewhere,Paracetamol level at four hours was below the treatment line and liver function was normal; no further bloods are needed,
+L0083,already_done_elsewhere,"Assessed by the liaison psychiatry team and already referred to the crisis resolution and home treatment team, who will contact the patient within 24 hours",
+L0084,diagnosis,intentional overdose of paracetamol,confirmed
+L0084,diagnosis,moderate depressive episode,suspected
+L0084,medication_action,Sertraline 50mg once daily — GP to review; please consider increasing to 100mg,
+L0084,medication_action,Please prescribe no more than seven days of medication at a time for the next month,
+L0084,medication_no_action,Combined oral contraceptive — no change,
+L0084,already_done_elsewhere,Paracetamol level at four hours was below the treatment line and liver function was normal; no further bloods are needed,
+L0084,already_done_elsewhere,"Assessed by the liaison psychiatry team and already referred to the crisis resolution and home treatment team, who will contact the patient within 24 hours",
+L0085,diagnosis,intentional overdose of paracetamol,confirmed
+L0085,diagnosis,moderate depressive episode,suspected
+L0085,medication_action,Sertraline 50mg once daily — GP to review; please consider increasing to 100mg,
+L0085,medication_action,Please prescribe no more than seven days of medication at a time for the next month,
+L0085,medication_no_action,Combined oral contraceptive — no change,
+L0085,referral_to_make,Please consider referral to NHS Talking Therapies once the crisis team discharge them,
+L0085,already_done_elsewhere,Paracetamol level at four hours was below the treatment line and liver function was normal; no further bloods are needed,
+L0085,already_done_elsewhere,"Assessed by the liaison psychiatry team and already referred to the crisis resolution and home treatment team, who will contact the patient within 24 hours",
+L0086,diagnosis,intentional overdose of paracetamol,confirmed
+L0086,diagnosis,moderate depressive episode,suspected
+L0086,medication_action,Sertraline 50mg once daily — GP to review; please consider increasing to 100mg,
+L0086,medication_action,Please prescribe no more than seven days of medication at a time for the next month,
+L0086,medication_no_action,Combined oral contraceptive — no change,
+L0086,already_done_elsewhere,Paracetamol level at four hours was below the treatment line and liver function was normal; no further bloods are needed,
+L0086,already_done_elsewhere,"Assessed by the liaison psychiatry team and already referred to the crisis resolution and home treatment team, who will contact the patient within 24 hours",
+L0087,diagnosis,intentional overdose of paracetamol,confirmed
+L0087,diagnosis,moderate depressive episode,suspected
+L0087,medication_action,Sertraline 50mg once daily — GP to review; please consider increasing to 100mg,
+L0087,medication_action,Please prescribe no more than seven days of medication at a time for the next month,
+L0087,medication_no_action,Combined oral contraceptive — no change,
+L0087,already_done_elsewhere,Paracetamol level at four hours was below the treatment line and liver function was normal; no further bloods are needed,
+L0087,already_done_elsewhere,"Assessed by the liaison psychiatry team and already referred to the crisis resolution and home treatment team, who will contact the patient within 24 hours",
+L0088,diagnosis,intentional overdose of paracetamol,confirmed
+L0088,diagnosis,moderate depressive episode,suspected
+L0088,medication_action,Sertraline 50mg once daily — GP to review; please consider increasing to 100mg,
+L0088,medication_action,Please prescribe no more than seven days of medication at a time for the next month,
+L0088,medication_no_action,Combined oral contraceptive — no change,
+L0088,referral_to_make,Please consider referral to NHS Talking Therapies once the crisis team discharge them,
+L0088,already_done_elsewhere,Paracetamol level at four hours was below the treatment line and liver function was normal; no further bloods are needed,
+L0088,already_done_elsewhere,"Assessed by the liaison psychiatry team and already referred to the crisis resolution and home treatment team, who will contact the patient within 24 hours",
+L0089,diagnosis,intentional overdose of paracetamol,confirmed
+L0089,diagnosis,moderate depressive episode,suspected
+L0089,medication_action,Sertraline 50mg once daily — GP to review; please consider increasing to 100mg,
+L0089,medication_action,Please prescribe no more than seven days of medication at a time for the next month,
+L0089,medication_no_action,Combined oral contraceptive — no change,
+L0089,already_done_elsewhere,Paracetamol level at four hours was below the treatment line and liver function was normal; no further bloods are needed,
+L0089,already_done_elsewhere,"Assessed by the liaison psychiatry team and already referred to the crisis resolution and home treatment team, who will contact the patient within 24 hours",
+L0090,diagnosis,intentional overdose of paracetamol,confirmed
+L0090,diagnosis,moderate depressive episode,suspected
+L0090,medication_action,Sertraline 50mg once daily — GP to review; please consider increasing to 100mg,
+L0090,medication_action,Please prescribe no more than seven days of medication at a time for the next month,
+L0090,medication_no_action,Combined oral contraceptive — no change,
+L0090,already_done_elsewhere,Paracetamol level at four hours was below the treatment line and liver function was normal; no further bloods are needed,
+L0090,already_done_elsewhere,"Assessed by the liaison psychiatry team and already referred to the crisis resolution and home treatment team, who will contact the patient within 24 hours",
+L0091,diagnosis,intentional overdose of paracetamol,confirmed
+L0091,diagnosis,moderate depressive episode,suspected
+L0091,medication_action,Sertraline 50mg once daily — GP to review; please consider increasing to 100mg,
+L0091,medication_action,Please prescribe no more than seven days of medication at a time for the next month,
+L0091,medication_no_action,Combined oral contraceptive — no change,
+L0091,referral_to_make,Please consider referral to NHS Talking Therapies once the crisis team discharge them,
+L0091,already_done_elsewhere,Paracetamol level at four hours was below the treatment line and liver function was normal; no further bloods are needed,
+L0091,already_done_elsewhere,"Assessed by the liaison psychiatry team and already referred to the crisis resolution and home treatment team, who will contact the patient within 24 hours",
+L0092,diagnosis,intentional overdose of paracetamol,confirmed
+L0092,diagnosis,moderate depressive episode,suspected
+L0092,medication_action,Sertraline 50mg once daily — GP to review; please consider increasing to 100mg,
+L0092,medication_action,Please prescribe no more than seven days of medication at a time for the next month,
+L0092,medication_no_action,Combined oral contraceptive — no change,
+L0092,already_done_elsewhere,Paracetamol level at four hours was below the treatment line and liver function was normal; no further bloods are needed,
+L0092,already_done_elsewhere,"Assessed by the liaison psychiatry team and already referred to the crisis resolution and home treatment team, who will contact the patient within 24 hours",
+L0093,diagnosis,intentional overdose of paracetamol,confirmed
+L0093,diagnosis,moderate depressive episode,suspected
+L0093,medication_action,Sertraline 50mg once daily — GP to review; please consider increasing to 100mg,
+L0093,medication_action,Please prescribe no more than seven days of medication at a time for the next month,
+L0093,medication_no_action,Combined oral contraceptive — no change,
+L0093,referral_to_make,Please consider referral to NHS Talking Therapies once the crisis team discharge them,
+L0093,already_done_elsewhere,Paracetamol level at four hours was below the treatment line and liver function was normal; no further bloods are needed,
+L0093,already_done_elsewhere,"Assessed by the liaison psychiatry team and already referred to the crisis resolution and home treatment team, who will contact the patient within 24 hours",
+L0094,diagnosis,intentional overdose of paracetamol,confirmed
+L0094,diagnosis,moderate depressive episode,suspected
+L0094,medication_action,Sertraline 50mg once daily — GP to review; please consider increasing to 100mg,
+L0094,medication_action,Please prescribe no more than seven days of medication at a time for the next month,
+L0094,medication_no_action,Combined oral contraceptive — no change,
+L0094,referral_to_make,Please consider referral to NHS Talking Therapies once the crisis team discharge them,
+L0094,already_done_elsewhere,Paracetamol level at four hours was below the treatment line and liver function was normal; no further bloods are needed,
+L0094,already_done_elsewhere,"Assessed by the liaison psychiatry team and already referred to the crisis resolution and home treatment team, who will contact the patient within 24 hours",
+L0095,diagnosis,intentional overdose of paracetamol,confirmed
+L0095,diagnosis,moderate depressive episode,suspected
+L0095,medication_action,Sertraline 50mg once daily — GP to review; please consider increasing to 100mg,
+L0095,medication_action,Please prescribe no more than seven days of medication at a time for the next month,
+L0095,medication_no_action,Combined oral contraceptive — no change,
+L0095,already_done_elsewhere,Paracetamol level at four hours was below the treatment line and liver function was normal; no further bloods are needed,
+L0095,already_done_elsewhere,"Assessed by the liaison psychiatry team and already referred to the crisis resolution and home treatment team, who will contact the patient within 24 hours",
+L0096,diagnosis,intentional overdose of paracetamol,confirmed
+L0096,diagnosis,moderate depressive episode,suspected
+L0096,medication_action,Sertraline 50mg once daily — GP to review; please consider increasing to 100mg,
+L0096,medication_action,Please prescribe no more than seven days of medication at a time for the next month,
+L0096,medication_no_action,Combined oral contraceptive — no change,
+L0096,already_done_elsewhere,Paracetamol level at four hours was below the treatment line and liver function was normal; no further bloods are needed,
+L0096,already_done_elsewhere,"Assessed by the liaison psychiatry team and already referred to the crisis resolution and home treatment team, who will contact the patient within 24 hours",
+L0097,diagnosis,intentional overdose of paracetamol,confirmed
+L0097,diagnosis,moderate depressive episode,suspected
+L0097,medication_action,Sertraline 50mg once daily — GP to review; please consider increasing to 100mg,
+L0097,medication_action,Please prescribe no more than seven days of medication at a time for the next month,
+L0097,medication_no_action,Combined oral contraceptive — no change,
+L0097,referral_to_make,Please consider referral to NHS Talking Therapies once the crisis team discharge them,
+L0097,already_done_elsewhere,Paracetamol level at four hours was below the treatment line and liver function was normal; no further bloods are needed,
+L0097,already_done_elsewhere,"Assessed by the liaison psychiatry team and already referred to the crisis resolution and home treatment team, who will contact the patient within 24 hours",
+L0098,diagnosis,intentional overdose of paracetamol,confirmed
+L0098,diagnosis,moderate depressive episode,suspected
+L0098,medication_action,Sertraline 50mg once daily — GP to review; please consider increasing to 100mg,
+L0098,medication_action,Please prescribe no more than seven days of medication at a time for the next month,
+L0098,medication_no_action,Combined oral contraceptive — no change,
+L0098,referral_to_make,Please consider referral to NHS Talking Therapies once the crisis team discharge them,
+L0098,already_done_elsewhere,Paracetamol level at four hours was below the treatment line and liver function was normal; no further bloods are needed,
+L0098,already_done_elsewhere,"Assessed by the liaison psychiatry team and already referred to the crisis resolution and home treatment team, who will contact the patient within 24 hours",
+L0099,diagnosis,intentional overdose of paracetamol,confirmed
+L0099,diagnosis,moderate depressive episode,suspected
+L0099,medication_action,Sertraline 50mg once daily — GP to review; please consider increasing to 100mg,
+L0099,medication_action,Please prescribe no more than seven days of medication at a time for the next month,
+L0099,medication_no_action,Combined oral contraceptive — no change,
+L0099,already_done_elsewhere,Paracetamol level at four hours was below the treatment line and liver function was normal; no further bloods are needed,
+L0099,already_done_elsewhere,"Assessed by the liaison psychiatry team and already referred to the crisis resolution and home treatment team, who will contact the patient within 24 hours",
+L0100,diagnosis,intentional overdose of paracetamol,confirmed
+L0100,diagnosis,moderate depressive episode,suspected
+L0100,medication_action,Sertraline 50mg once daily — GP to review; please consider increasing to 100mg,
+L0100,medication_action,Please prescribe no more than seven days of medication at a time for the next month,
+L0100,medication_no_action,Combined oral contraceptive — no change,
+L0100,referral_to_make,Please consider referral to NHS Talking Therapies once the crisis team discharge them,
+L0100,already_done_elsewhere,Paracetamol level at four hours was below the treatment line and liver function was normal; no further bloods are needed,
+L0100,already_done_elsewhere,"Assessed by the liaison psychiatry team and already referred to the crisis resolution and home treatment team, who will contact the patient within 24 hours",
+L0101,diagnosis,mild hypothermia,confirmed
+L0101,diagnosis,acute stress reaction,possible
+L0101,diagnosis,first episode psychosis,suspected
+L0101,medication_no_action,No regular medication,
+L0101,medication_no_action,Lorazepam 1mg given once in the department — no ongoing prescription,
+L0101,test_to_do,Please repeat FBC and U&Es in one week; creatinine was 128 on arrival,
+L0101,referral_to_make,Please refer urgently to the early intervention in psychosis service — we were unable to make this referral out of hours,
+L0102,diagnosis,mild hypothermia,confirmed
+L0102,diagnosis,acute stress reaction,possible
+L0102,diagnosis,first episode psychosis,suspected
+L0102,medication_no_action,No regular medication,
+L0102,medication_no_action,Lorazepam 1mg given once in the department — no ongoing prescription,
+L0102,test_to_do,Please repeat FBC and U&Es in one week; creatinine was 128 on arrival,
+L0102,referral_to_make,Please refer urgently to the early intervention in psychosis service — we were unable to make this referral out of hours,
+L0103,diagnosis,mild hypothermia,confirmed
+L0103,diagnosis,acute stress reaction,possible
+L0103,diagnosis,first episode psychosis,suspected
+L0103,medication_no_action,No regular medication,
+L0103,medication_no_action,Lorazepam 1mg given once in the department — no ongoing prescription,
+L0103,test_to_do,Please repeat FBC and U&Es in one week; creatinine was 128 on arrival,
+L0103,referral_to_make,Please refer urgently to the early intervention in psychosis service — we were unable to make this referral out of hours,
+L0104,diagnosis,mild hypothermia,confirmed
+L0104,diagnosis,acute stress reaction,possible
+L0104,diagnosis,first episode psychosis,suspected
+L0104,medication_no_action,No regular medication,
+L0104,medication_no_action,Lorazepam 1mg given once in the department — no ongoing prescription,
+L0104,test_to_do,Please repeat FBC and U&Es in one week; creatinine was 128 on arrival,
+L0104,referral_to_make,Please refer urgently to the early intervention in psychosis service — we were unable to make this referral out of hours,
+L0105,diagnosis,mild hypothermia,confirmed
+L0105,diagnosis,acute stress reaction,possible
+L0105,diagnosis,first episode psychosis,suspected
+L0105,medication_no_action,No regular medication,
+L0105,medication_no_action,Lorazepam 1mg given once in the department — no ongoing prescription,
+L0105,test_to_do,Please repeat FBC and U&Es in one week; creatinine was 128 on arrival,
+L0105,referral_to_make,Please refer urgently to the early intervention in psychosis service — we were unable to make this referral out of hours,
+L0106,diagnosis,mild hypothermia,confirmed
+L0106,diagnosis,acute stress reaction,possible
+L0106,diagnosis,first episode psychosis,suspected
+L0106,medication_no_action,No regular medication,
+L0106,medication_no_action,Lorazepam 1mg given once in the department — no ongoing prescription,
+L0106,test_to_do,Please repeat FBC and U&Es in one week; creatinine was 128 on arrival,
+L0106,referral_to_make,Please refer urgently to the early intervention in psychosis service — we were unable to make this referral out of hours,
+L0107,diagnosis,mild hypothermia,confirmed
+L0107,diagnosis,acute stress reaction,possible
+L0107,diagnosis,first episode psychosis,suspected
+L0107,medication_no_action,No regular medication,
+L0107,medication_no_action,Lorazepam 1mg given once in the department — no ongoing prescription,
+L0107,test_to_do,Please repeat FBC and U&Es in one week; creatinine was 128 on arrival,
+L0107,referral_to_make,Please refer urgently to the early intervention in psychosis service — we were unable to make this referral out of hours,
+L0108,diagnosis,mild hypothermia,confirmed
+L0108,diagnosis,acute stress reaction,possible
+L0108,diagnosis,first episode psychosis,suspected
+L0108,medication_no_action,No regular medication,
+L0108,medication_no_action,Lorazepam 1mg given once in the department — no ongoing prescription,
+L0108,test_to_do,Please repeat FBC and U&Es in one week; creatinine was 128 on arrival,
+L0108,referral_to_make,Please refer urgently to the early intervention in psychosis service — we were unable to make this referral out of hours,
+L0109,diagnosis,mild hypothermia,confirmed
+L0109,diagnosis,acute stress reaction,possible
+L0109,diagnosis,first episode psychosis,suspected
+L0109,medication_no_action,No regular medication,
+L0109,medication_no_action,Lorazepam 1mg given once in the department — no ongoing prescription,
+L0109,test_to_do,Please repeat FBC and U&Es in one week; creatinine was 128 on arrival,
+L0109,referral_to_make,Please refer urgently to the early intervention in psychosis service — we were unable to make this referral out of hours,
+L0110,diagnosis,mild hypothermia,confirmed
+L0110,diagnosis,acute stress reaction,possible
+L0110,diagnosis,first episode psychosis,suspected
+L0110,medication_no_action,No regular medication,
+L0110,medication_no_action,Lorazepam 1mg given once in the department — no ongoing prescription,
+L0110,test_to_do,Please repeat FBC and U&Es in one week; creatinine was 128 on arrival,
+L0110,referral_to_make,Please refer urgently to the early intervention in psychosis service — we were unable to make this referral out of hours,
+L0111,diagnosis,mild hypothermia,confirmed
+L0111,diagnosis,acute stress reaction,possible
+L0111,diagnosis,first episode psychosis,suspected
+L0111,medication_no_action,No regular medication,
+L0111,medication_no_action,Lorazepam 1mg given once in the department — no ongoing prescription,
+L0111,test_to_do,Please repeat FBC and U&Es in one week; creatinine was 128 on arrival,
+L0111,referral_to_make,Please refer urgently to the early intervention in psychosis service — we were unable to make this referral out of hours,
+L0112,diagnosis,mild hypothermia,confirmed
+L0112,diagnosis,acute stress reaction,possible
+L0112,diagnosis,first episode psychosis,suspected
+L0112,medication_no_action,No regular medication,
+L0112,medication_no_action,Lorazepam 1mg given once in the department — no ongoing prescription,
+L0112,test_to_do,Please repeat FBC and U&Es in one week; creatinine was 128 on arrival,
+L0112,referral_to_make,Please refer urgently to the early intervention in psychosis service — we were unable to make this referral out of hours,
+L0113,diagnosis,mild hypothermia,confirmed
+L0113,diagnosis,acute stress reaction,possible
+L0113,diagnosis,first episode psychosis,suspected
+L0113,medication_no_action,No regular medication,
+L0113,medication_no_action,Lorazepam 1mg given once in the department — no ongoing prescription,
+L0113,test_to_do,Please repeat FBC and U&Es in one week; creatinine was 128 on arrival,
+L0113,referral_to_make,Please refer urgently to the early intervention in psychosis service — we were unable to make this referral out of hours,
+L0114,diagnosis,mild hypothermia,confirmed
+L0114,diagnosis,acute stress reaction,possible
+L0114,diagnosis,first episode psychosis,suspected
+L0114,medication_no_action,No regular medication,
+L0114,medication_no_action,Lorazepam 1mg given once in the department — no ongoing prescription,
+L0114,test_to_do,Please repeat FBC and U&Es in one week; creatinine was 128 on arrival,
+L0114,referral_to_make,Please refer urgently to the early intervention in psychosis service — we were unable to make this referral out of hours,
+L0115,diagnosis,mild hypothermia,confirmed
+L0115,diagnosis,acute stress reaction,possible
+L0115,diagnosis,first episode psychosis,suspected
+L0115,medication_no_action,No regular medication,
+L0115,medication_no_action,Lorazepam 1mg given once in the department — no ongoing prescription,
+L0115,test_to_do,Please repeat FBC and U&Es in one week; creatinine was 128 on arrival,
+L0115,referral_to_make,Please refer urgently to the early intervention in psychosis service — we were unable to make this referral out of hours,
+L0116,diagnosis,mild hypothermia,confirmed
+L0116,diagnosis,acute stress reaction,possible
+L0116,diagnosis,first episode psychosis,suspected
+L0116,medication_no_action,No regular medication,
+L0116,medication_no_action,Lorazepam 1mg given once in the department — no ongoing prescription,
+L0116,test_to_do,Please repeat FBC and U&Es in one week; creatinine was 128 on arrival,
+L0116,referral_to_make,Please refer urgently to the early intervention in psychosis service — we were unable to make this referral out of hours,
+L0117,diagnosis,mild hypothermia,confirmed
+L0117,diagnosis,acute stress reaction,possible
+L0117,diagnosis,first episode psychosis,suspected
+L0117,medication_no_action,No regular medication,
+L0117,medication_no_action,Lorazepam 1mg given once in the department — no ongoing prescription,
+L0117,test_to_do,Please repeat FBC and U&Es in one week; creatinine was 128 on arrival,
+L0117,referral_to_make,Please refer urgently to the early intervention in psychosis service — we were unable to make this referral out of hours,
+L0118,diagnosis,mild hypothermia,confirmed
+L0118,diagnosis,acute stress reaction,possible
+L0118,diagnosis,first episode psychosis,suspected
+L0118,medication_no_action,No regular medication,
+L0118,medication_no_action,Lorazepam 1mg given once in the department — no ongoing prescription,
+L0118,test_to_do,Please repeat FBC and U&Es in one week; creatinine was 128 on arrival,
+L0118,referral_to_make,Please refer urgently to the early intervention in psychosis service — we were unable to make this referral out of hours,
+L0119,diagnosis,mild hypothermia,confirmed
+L0119,diagnosis,acute stress reaction,possible
+L0119,diagnosis,first episode psychosis,suspected
+L0119,medication_no_action,No regular medication,
+L0119,medication_no_action,Lorazepam 1mg given once in the department — no ongoing prescription,
+L0119,test_to_do,Please repeat FBC and U&Es in one week; creatinine was 128 on arrival,
+L0119,referral_to_make,Please refer urgently to the early intervention in psychosis service — we were unable to make this referral out of hours,
+L0120,diagnosis,mild hypothermia,confirmed
+L0120,diagnosis,acute stress reaction,possible
+L0120,diagnosis,first episode psychosis,suspected
+L0120,medication_no_action,No regular medication,
+L0120,medication_no_action,Lorazepam 1mg given once in the department — no ongoing prescription,
+L0120,test_to_do,Please repeat FBC and U&Es in one week; creatinine was 128 on arrival,
+L0120,referral_to_make,Please refer urgently to the early intervention in psychosis service — we were unable to make this referral out of hours,
+L0121,diagnosis,"bipolar affective disorder, currently in remission (F31.7)",confirmed
+L0121,medication_action,"Sertraline 50mg once daily — started in clinic, please add to repeat prescription",
+L0121,medication_no_action,"Aripiprazole 10mg once daily — continue, no change",
+L0121,test_to_do,Please arrange an ECG before the next review — the QTc was borderline on the last tracing,
+L0121,already_done_elsewhere,"Already referred to the psychology service by this team, who will contact the patient directly",
+L0122,diagnosis,"schizoaffective disorder, depressive type (F25.1)",confirmed
+L0122,medication_action,Olanzapine 15mg at night — GP to review in view of 6kg weight gain since starting,
+L0122,medication_no_action,"Lithium carbonate 400mg at night — continued, levels monitored by this team",
+L0122,test_to_do,Please arrange an ECG before the next review — the QTc was borderline on the last tracing,
+L0123,diagnosis,"schizoaffective disorder, depressive type (F25.1)",confirmed
+L0123,medication_action,"Sertraline 50mg once daily — started in clinic, please add to repeat prescription",
+L0123,medication_no_action,"Paliperidone palmitate 100mg monthly depot — given by this team, no action for the practice",
+L0123,test_to_do,Please arrange an ECG before the next review — the QTc was borderline on the last tracing,
+L0123,already_done_elsewhere,"Already referred to the psychology service by this team, who will contact the patient directly",
+L0124,diagnosis,paranoid schizophrenia (F20.0),confirmed
+L0124,medication_action,Olanzapine 15mg at night — GP to review in view of 6kg weight gain since starting,
+L0124,medication_no_action,"Paliperidone palmitate 100mg monthly depot — given by this team, no action for the practice",
+L0124,test_to_do,Please arrange an ECG before the next review — the QTc was borderline on the last tracing,
+L0124,already_done_elsewhere,"Already referred to the psychology service by this team, who will contact the patient directly",
+L0125,diagnosis,"bipolar affective disorder, currently in remission (F31.7)",confirmed
+L0125,medication_action,Olanzapine 15mg at night — GP to review in view of 6kg weight gain since starting,
+L0125,medication_no_action,"Paliperidone palmitate 100mg monthly depot — given by this team, no action for the practice",
+L0125,test_to_do,Please arrange an ECG before the next review — the QTc was borderline on the last tracing,
+L0125,already_done_elsewhere,"Already referred to the psychology service by this team, who will contact the patient directly",
+L0126,diagnosis,"bipolar affective disorder, currently in remission (F31.7)",confirmed
+L0126,medication_action,Olanzapine 15mg at night — GP to review in view of 6kg weight gain since starting,
+L0126,medication_no_action,"Paliperidone palmitate 100mg monthly depot — given by this team, no action for the practice",
+L0126,test_to_do,Please arrange an ECG before the next review — the QTc was borderline on the last tracing,
+L0126,already_done_elsewhere,"Already referred to the psychology service by this team, who will contact the patient directly",
+L0127,diagnosis,paranoid schizophrenia (F20.0),confirmed
+L0127,medication_action,Olanzapine 15mg at night — GP to review in view of 6kg weight gain since starting,
+L0127,medication_no_action,"Lithium carbonate 400mg at night — continued, levels monitored by this team",
+L0127,test_to_do,Please arrange an ECG before the next review — the QTc was borderline on the last tracing,
+L0127,already_done_elsewhere,"Already referred to the psychology service by this team, who will contact the patient directly",
+L0128,diagnosis,paranoid schizophrenia (F20.0),confirmed
+L0128,medication_action,Olanzapine 15mg at night — GP to review in view of 6kg weight gain since starting,
+L0128,medication_no_action,"Aripiprazole 10mg once daily — continue, no change",
+L0128,test_to_do,Please arrange an ECG before the next review — the QTc was borderline on the last tracing,
+L0128,already_done_elsewhere,"Already referred to the psychology service by this team, who will contact the patient directly",
+L0129,diagnosis,"schizoaffective disorder, depressive type (F25.1)",confirmed
+L0129,medication_action,"Sertraline 50mg once daily — started in clinic, please add to repeat prescription",
+L0129,medication_no_action,"Lithium carbonate 400mg at night — continued, levels monitored by this team",
+L0129,test_to_do,Please arrange an ECG before the next review — the QTc was borderline on the last tracing,
+L0129,already_done_elsewhere,"Already referred to the psychology service by this team, who will contact the patient directly",
+L0130,diagnosis,paranoid schizophrenia (F20.0),confirmed
+L0130,medication_action,"Sertraline 50mg once daily — started in clinic, please add to repeat prescription",
+L0130,medication_no_action,"Paliperidone palmitate 100mg monthly depot — given by this team, no action for the practice",
+L0130,test_to_do,Please arrange an ECG before the next review — the QTc was borderline on the last tracing,
+L0130,already_done_elsewhere,"Already referred to the psychology service by this team, who will contact the patient directly",
+L0131,diagnosis,"schizoaffective disorder, depressive type (F25.1)",confirmed
+L0131,medication_action,Olanzapine 15mg at night — GP to review in view of 6kg weight gain since starting,
+L0131,medication_no_action,"Aripiprazole 10mg once daily — continue, no change",
+L0131,test_to_do,Please arrange an ECG before the next review — the QTc was borderline on the last tracing,
+L0131,already_done_elsewhere,"Already referred to the psychology service by this team, who will contact the patient directly",
+L0132,diagnosis,"bipolar affective disorder, currently in remission (F31.7)",confirmed
+L0132,medication_action,Olanzapine 15mg at night — GP to review in view of 6kg weight gain since starting,
+L0132,medication_no_action,"Lithium carbonate 400mg at night — continued, levels monitored by this team",
+L0132,test_to_do,Please arrange an ECG before the next review — the QTc was borderline on the last tracing,
+L0133,diagnosis,"schizoaffective disorder, depressive type (F25.1)",confirmed
+L0133,medication_action,"Sertraline 50mg once daily — started in clinic, please add to repeat prescription",
+L0133,medication_no_action,"Lithium carbonate 400mg at night — continued, levels monitored by this team",
+L0133,test_to_do,Please arrange an ECG before the next review — the QTc was borderline on the last tracing,
+L0133,already_done_elsewhere,"Already referred to the psychology service by this team, who will contact the patient directly",
+L0134,diagnosis,paranoid schizophrenia (F20.0),confirmed
+L0134,medication_action,Olanzapine 15mg at night — GP to review in view of 6kg weight gain since starting,
+L0134,medication_no_action,"Aripiprazole 10mg once daily — continue, no change",
+L0134,test_to_do,Please arrange an ECG before the next review — the QTc was borderline on the last tracing,
+L0134,already_done_elsewhere,"Already referred to the psychology service by this team, who will contact the patient directly",
+L0135,diagnosis,"bipolar affective disorder, currently in remission (F31.7)",confirmed
+L0135,medication_action,"Sertraline 50mg once daily — started in clinic, please add to repeat prescription",
+L0135,medication_no_action,"Paliperidone palmitate 100mg monthly depot — given by this team, no action for the practice",
+L0135,test_to_do,Please arrange an ECG before the next review — the QTc was borderline on the last tracing,
+L0136,diagnosis,paranoid schizophrenia (F20.0),confirmed
+L0136,medication_action,Olanzapine 15mg at night — GP to review in view of 6kg weight gain since starting,
+L0136,medication_no_action,"Lithium carbonate 400mg at night — continued, levels monitored by this team",
+L0136,test_to_do,Please arrange an ECG before the next review — the QTc was borderline on the last tracing,
+L0137,diagnosis,"schizoaffective disorder, depressive type (F25.1)",confirmed
+L0137,medication_action,"Sertraline 50mg once daily — started in clinic, please add to repeat prescription",
+L0137,medication_no_action,"Aripiprazole 10mg once daily — continue, no change",
+L0137,test_to_do,Please arrange an ECG before the next review — the QTc was borderline on the last tracing,
+L0137,already_done_elsewhere,"Already referred to the psychology service by this team, who will contact the patient directly",
+L0138,diagnosis,"bipolar affective disorder, currently in remission (F31.7)",confirmed
+L0138,medication_action,Olanzapine 15mg at night — GP to review in view of 6kg weight gain since starting,
+L0138,medication_no_action,"Aripiprazole 10mg once daily — continue, no change",
+L0138,test_to_do,Please arrange an ECG before the next review — the QTc was borderline on the last tracing,
+L0138,already_done_elsewhere,"Already referred to the psychology service by this team, who will contact the patient directly",
+L0139,diagnosis,paranoid schizophrenia (F20.0),confirmed
+L0139,medication_action,"Sertraline 50mg once daily — started in clinic, please add to repeat prescription",
+L0139,medication_no_action,"Lithium carbonate 400mg at night — continued, levels monitored by this team",
+L0139,test_to_do,Please arrange an ECG before the next review — the QTc was borderline on the last tracing,
+L0139,already_done_elsewhere,"Already referred to the psychology service by this team, who will contact the patient directly",
+L0140,diagnosis,paranoid schizophrenia (F20.0),confirmed
+L0140,medication_action,Olanzapine 15mg at night — GP to review in view of 6kg weight gain since starting,
+L0140,medication_no_action,"Lithium carbonate 400mg at night — continued, levels monitored by this team",
+L0140,test_to_do,Please arrange an ECG before the next review — the QTc was borderline on the last tracing,
+L0140,already_done_elsewhere,"Already referred to the psychology service by this team, who will contact the patient directly",
+L0161,test_to_do,Please repeat renal function in three months.,
+L0162,test_to_do,Please repeat renal function in three months.,
+L0163,medication_action,Please consider a review of statin therapy and adherence.,
+L0164,test_to_do,Please repeat renal function in three months.,
+L0165,medication_action,Please consider a review of statin therapy and adherence.,
+L0166,medication_action,Please consider a review of statin therapy and adherence.,
+L0167,test_to_do,Please repeat renal function in three months.,
+L0168,medication_action,Please consider a review of statin therapy and adherence.,
+L0169,medication_action,Please consider a review of statin therapy and adherence.,
+L0170,test_to_do,Please repeat renal function in three months.,
+L0171,test_to_do,Please repeat renal function in three months.,
+L0172,test_to_do,Please repeat renal function in three months.,
+L0173,test_to_do,Please repeat renal function in three months.,
+L0174,medication_action,Please consider a review of statin therapy and adherence.,
+L0175,test_to_do,Please repeat renal function in three months.,
+L0176,test_to_do,Please repeat renal function in three months.,
+L0177,medication_action,Please consider a review of statin therapy and adherence.,
+L0178,test_to_do,Please repeat renal function in three months.,
+L0179,medication_action,Please consider a review of statin therapy and adherence.,
+L0180,medication_action,Please consider a review of statin therapy and adherence.,
+L0185,diagnosis,osteoarthritis of the right knee,confirmed
+L0185,medication_action,Please start mebeverine 135mg three times a day before meals,
+L0185,medication_no_action,Levothyroxine 100 micrograms once daily — continue at the current dose,
+L0185,test_to_do,Please check HbA1c and renal function in three months,
+L0185,already_done_elsewhere,Referred for an echocardiogram; the department will contact the patient directly,
+L0186,medication_action,Please consider stopping naproxen in view of the reduced renal function,
+L0186,medication_no_action,"Metformin 1g twice daily — continue, no change",
+L0186,referral_to_make,Please consider referral to the community dietitian,
+L0186,already_done_elsewhere,Referred for an echocardiogram; the department will contact the patient directly,
+L0187,medication_action,Please consider stopping naproxen in view of the reduced renal function,
+L0187,medication_no_action,"Metformin 1g twice daily — continue, no change",
+L0187,referral_to_make,Please consider referral to the community dietitian,
+L0188,diagnosis,inflammatory arthritis,suspected
+L0188,medication_action,Please start mebeverine 135mg three times a day before meals,
+L0188,medication_no_action,Levothyroxine 100 micrograms once daily — continue at the current dose,
+L0188,referral_to_make,Please consider referral to the community dietitian,
+L0188,already_done_elsewhere,"Rheumatoid factor and anti-CCP antibodies requested today, to be reviewed in this clinic",
+L0188,already_done_elsewhere,Referred for an echocardiogram; the department will contact the patient directly,
+L0189,diagnosis,community-acquired pneumonia,confirmed
+L0189,diagnosis,iron deficiency anaemia,possible
+L0189,medication_action,Furosemide increased to 40mg once daily — GP to review the dose in two weeks,
+L0189,medication_no_action,"Atorvastatin 20mg once daily — continued, no change",
+L0189,medication_no_action,Clarithromycin 500mg twice daily for 5 days — course completed on the ward,
+L0189,test_to_do,Please repeat full blood count in two weeks to confirm resolution,
+L0189,already_done_elsewhere,"Already referred to the respiratory nurse specialists by the ward team, who will contact the patient",
+L0189,already_done_elsewhere,An echocardiogram has been requested by the ward; the department will contact the patient directly,
+L0190,diagnosis,lower gastrointestinal bleed,confirmed
+L0190,diagnosis,transient ischaemic attack,suspected
+L0190,medication_action,Furosemide increased to 40mg once daily — GP to review the dose in two weeks,
+L0190,medication_no_action,Clarithromycin 500mg twice daily for 5 days — course completed on the ward,
+L0190,medication_no_action,"Atorvastatin 20mg once daily — continued, no change",
+L0190,test_to_do,Please repeat urea and electrolytes in one week,
+L0190,referral_to_make,Please consider referral to pulmonary rehabilitation,
+L0190,already_done_elsewhere,"Already referred to the respiratory nurse specialists by the ward team, who will contact the patient",
+L0191,diagnosis,community-acquired pneumonia,confirmed
+L0191,diagnosis,pulmonary embolism,suspected
+L0191,medication_action,Furosemide increased to 40mg once daily — GP to review the dose in two weeks,
+L0191,medication_no_action,"Atorvastatin 20mg once daily — continued, no change",
+L0191,medication_no_action,"Ramipril 5mg once daily — already on repeat prescription, no change",
+L0191,test_to_do,Please repeat full blood count in two weeks to confirm resolution,
+L0191,referral_to_make,Please refer to the heart failure specialist nurse service,
+L0191,already_done_elsewhere,An echocardiogram has been requested by the ward; the department will contact the patient directly,
+L0192,diagnosis,lower gastrointestinal bleed,confirmed
+L0192,diagnosis,transient ischaemic attack,suspected
+L0192,medication_action,Furosemide increased to 40mg once daily — GP to review the dose in two weeks,
+L0192,medication_no_action,"Ramipril 5mg once daily — already on repeat prescription, no change",
+L0192,medication_no_action,Clarithromycin 500mg twice daily for 5 days — course completed on the ward,
+L0192,test_to_do,Please repeat urea and electrolytes in one week,
+L0192,test_to_do,Please repeat full blood count in two weeks to confirm resolution,
+L0192,already_done_elsewhere,An echocardiogram has been requested by the ward; the department will contact the patient directly,
+L0197,diagnosis,community-acquired pneumonia,confirmed
+L0197,diagnosis,transient ischaemic attack,suspected
+L0197,medication_action,Furosemide increased to 40mg once daily — GP to review the dose in two weeks,
+L0197,medication_no_action,"Atorvastatin 20mg once daily — continued, no change",
+L0197,medication_no_action,"Ramipril 5mg once daily — already on repeat prescription, no change",
+L0197,test_to_do,Please repeat urea and electrolytes in one week,
+L0197,referral_to_make,Please consider referral to pulmonary rehabilitation,
+L0197,already_done_elsewhere,"Already referred to the respiratory nurse specialists by the ward team, who will contact the patient",
+L0198,diagnosis,cellulitis of the left lower limb,confirmed
+L0198,diagnosis,iron deficiency anaemia,possible
+L0198,medication_action,"Bisoprolol 2.5mg once daily — started on the ward, please add to repeat prescription",
+L0198,medication_no_action,"Atorvastatin 20mg once daily — continued, no change",
+L0198,medication_no_action,Clarithromycin 500mg twice daily for 5 days — course completed on the ward,
+L0198,test_to_do,Please repeat full blood count in two weeks to confirm resolution,
+L0198,referral_to_make,Please refer to the heart failure specialist nurse service,
+L0198,already_done_elsewhere,An echocardiogram has been requested by the ward; the department will contact the patient directly,
+L0199,diagnosis,cellulitis of the left lower limb,confirmed
+L0199,diagnosis,decompensated heart failure,possible
+L0199,medication_action,"Bisoprolol 2.5mg once daily — started on the ward, please add to repeat prescription",
+L0199,medication_no_action,"Ramipril 5mg once daily — already on repeat prescription, no change",
+L0199,medication_no_action,Clarithromycin 500mg twice daily for 5 days — course completed on the ward,
+L0199,test_to_do,Please repeat full blood count in two weeks to confirm resolution,
+L0199,already_done_elsewhere,"Already referred to the respiratory nurse specialists by the ward team, who will contact the patient",
+L0199,already_done_elsewhere,An echocardiogram has been requested by the ward; the department will contact the patient directly,
+L0200,diagnosis,lower gastrointestinal bleed,confirmed
+L0200,diagnosis,decompensated heart failure,possible
+L0200,medication_action,"Omeprazole 20mg once daily — no ongoing indication, please consider stopping",
+L0200,medication_no_action,Clarithromycin 500mg twice daily for 5 days — course completed on the ward,
+L0200,medication_no_action,"Ramipril 5mg once daily — already on repeat prescription, no change",
+L0200,test_to_do,Please repeat full blood count in two weeks to confirm resolution,
+L0200,referral_to_make,Please refer to the heart failure specialist nurse service,
+L0200,already_done_elsewhere,"Already referred to the respiratory nurse specialists by the ward team, who will contact the patient",
